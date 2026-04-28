@@ -1,0 +1,182 @@
+CRITICAL - 2026-04-13 10:33:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:33:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:35:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:35:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:38:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:38:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:38:15 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:38:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:40:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:41:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:42:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:42:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 10:42:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
+CRITICAL - 2026-04-13 11:24:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "p_keranjang.php"
+[Method: GET, Route: keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('p_keranjang.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('p_keranjang', [], true)
+ 3 APPPATH\Controllers\TransaksiController.php(12): view('p_keranjang')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\TransaksiController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\codeigniter4-framework-b3359be\\public\\index.php')
